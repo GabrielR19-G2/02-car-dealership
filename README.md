@@ -80,6 +80,13 @@ $ yarn install -g @nestjs/mau
 $ mau deploy
 ```
 
+.map -> relacion entre js y ts. 
+
+# Production
+```
+yarn build
+yarn start:prod
+```
 
 ## License
 
